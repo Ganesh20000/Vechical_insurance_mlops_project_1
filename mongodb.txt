@@ -1,0 +1,9 @@
+cBIEhG07kzTuw4Db password
+
+ganeshkarli19_db_user user 
+
+
+
+compass
+
+mongodb+srv://ganeshkarli19_db_user:<db_password>@cluster5.lcws1ih.mongodb.net/
